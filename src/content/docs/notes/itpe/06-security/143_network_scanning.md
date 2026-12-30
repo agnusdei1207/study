@@ -100,7 +100,7 @@ Windows 계열은 열림·닫힘 모두 RST 응답
 - 핵심 요약 : 외부 노출 자산을 상시 발견하고, 관리 포트를 은닉하며, 스캔 행위를 조기에 탐지하는 능동 방어 체계로 운영하는 방향.
 
 1. 기업의 외부 노출 자산(도메인, 서브도메인, 공인 IP)을 주기적으로 자동 탐색하는 EASM (External Attack Surface Management) 체계를 도입하여, 섀도 IT(Shadow IT)와 승인되지 않은 공개 포트를 정기적으로 찾아내는 것이 바람직.
-2. SSH(Secure Shell)나 RDP(Remote Desktop Protocol) 같은 관리 포트는 평상시 외부에서 닫아 두고, 사전에 인증된 단일 패킷을 받았을 때만 특정 출발지에 일시적으로 여는 SPA (Single Packet Authorization) 방식이나 포트 노킹(Port Knocking)을 검토할 필요가 있.
+2. SSH(Secure Shell)나 RDP(Remote Desktop Protocol) 같은 관리 포트는 평상시 외부에서 닫아 두고, 사전에 인증된 단일 패킷을 받았을 때만 특정 출발지에 일시적으로 여는 SPA (Single Packet Authorization) 방식이나 포트 노킹(Port Knocking)을 검토할 필요가 있음.
 3. 사용하지 않는 IP 대역과 포트에 허니팟 (Honeypot)을 배치하여 스캔 행위를 조기에 감지하고, 공격 원천 IP를 관제 체계에 자동 공유하여 대응 시간을 줄여야 한.
 
 ## Ⅶ. 결론

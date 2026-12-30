@@ -24,10 +24,10 @@ extra:
 
 ## Ⅱ. 쿠버네티스의 특징 및 장점
 - 핵심 요약 : 선언형 API와 조정 루프가 노드 장애와 수요 변화에 대응.
-- Pod는 함께 배치되는 최소 실행 단위 → 컨테이너 간 네트워크·스토리지 공유.
-- Deployment는 복제 수와 롤아웃을 관리 → 선언된 버전으로 점진 배포.
-- Service는 안정적 네트워크 주소와 로드분산 제공 → 일시적 Pod IP 변화 추상화.
-- Scheduler, Controller Manager, API Server, etcd가 제어 평면 구성.
+1. Pod는 함께 배치되는 최소 실행 단위 → 컨테이너 간 네트워크·스토리지 공유.
+2. Deployment는 복제 수와 롤아웃을 관리 → 선언된 버전으로 점진 배포.
+3. Service는 안정적 네트워크 주소와 로드분산 제공 → 일시적 Pod IP 변화 추상화.
+4. Scheduler, Controller Manager, API Server, etcd가 제어 평면 구성.
 
 ## Ⅲ. 쿠버네티스의 구조 (흐름)
 - 핵심 요약 : 사용자가 원하는 상태를 API에 선언하고 컨트롤러와 노드 에이전트가 실제 상태를 맞춤.

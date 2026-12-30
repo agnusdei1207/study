@@ -36,10 +36,9 @@ extra:
 
 1. 패킷 스프레잉 (Packet Spraying) : 하나의 플로우를 패킷 단위로 나눠 ECMP(Equal-Cost Multi-Path) 경로에 분산 → 특정 링크 쏠림과 혼잡 감소.
 2. 비순서 전달과 수신단 재정렬 : 패킷이 서로 다른 경로로 도착해도 수신 NIC(Network Interface Card)가 순서를 복원 → 스위치는 단순 전달만 수행.
-3. 패킷 트림 (Packet Trimming) : 혼잡 시 패킷 전체 폐기 대신 페이로드를 잘라 헤더만 송신단에 통보 → 빠른 혼잡 신호 확보와 재전송 절약.
-4. 수신자 주도 크레딧 흐름 제어 (Receiver-Driven Credit Flow Control) : 수신 측이 버퍼 여유만큼 송신 권한 부여 → 인캐스트 버퍼 과부하 방지.
-5. 저지연 전방 오류정정 (LL-FEC, Low-Latency Forward Error Correction) : 물리 계층 오류를 수신 측에서 즉시 정정 → 재전송 지연 회피.
-6. 이더넷 운영 모델 계승 : 기존 이더넷의 관리·진단 도구와 호환 유지 → 운영 조직의 재학습 부담 감소.
+3. 손실·혼잡 신호 최적화 : 패킷 트림 (Packet Trimming)으로 혼잡 시 헤더만 송신단에 통보해 빠른 혼잡 신호를 얻고, 저지연 전방 오류정정 (LL-FEC, Low-Latency Forward Error Correction)으로 물리 계층 오류를 즉시 정정 → 재전송 지연과 대역 낭비 감소.
+4. 수신자 주도 크레딧 흐름 제어 (Receiver-Driven Credit Flow Control) : 수신 측이 버퍼 여유만큼 송신 권한을 부여 → 인캐스트 버퍼 과부하 방지.
+5. 이더넷 운영 모델 계승 : 기존 이더넷의 관리·진단 도구와 호환 유지 → 운영 조직의 재학습 부담 감소.
 
 ## Ⅲ. Ultra Ethernet의 구조 (흐름)
 

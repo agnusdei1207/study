@@ -95,7 +95,7 @@ LDAP 서버 → 인증 결과 반환
 - 핵심 요약 : 레거시 디렉터리를 직접 노출하지 않고 현대적 신원 연합과 강력한 인증을 앞단에 두는 구조로 전환하는 방향.
 
 1. 온프레미스 레거시 LDAP을 외부에 직접 노출하지 않고, Okta, Keycloak, Entra ID 같은 신원 연합 플랫폼을 전면에 두어 다중 인증(MFA, Multi-Factor Authentication)과 결합하는 계정 브리지 구조를 세우는 것이 바람직.
-2. Active Directory 환경이라면 LDAP 단순 바인드를 금지하고 LDAP 서명(LDAP signing)과 채널 바인딩(channel binding)을 강제하여, 인증 중계(릴레이) 공격을 구조적으로 막는 정책을 둘 필요가 있.
+2. Active Directory 환경이라면 LDAP 단순 바인드를 금지하고 LDAP 서명(LDAP signing)과 채널 바인딩(channel binding)을 강제하여, 인증 중계(릴레이) 공격을 구조적으로 막는 정책을 둘 필요가 있음.
 3. 디렉터리 접근 권한은 최소 권한(Least Privilege) 원칙으로 설계하여 익명 읽기를 기본 비활성화하고, 비밀번호 해시나 주민번호 같은 기밀 속성은 ACL (Access Control List, 접근 제어 목록)으로 은닉하는 운영 기준을 세워야 한.
 
 ## Ⅶ. 결론

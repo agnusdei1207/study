@@ -36,10 +36,9 @@ extra:
 
 1. AI/ML 네이티브 무선 인터페이스 : 채널 상태 정보(CSI, Channel State Information) 피드백과 빔 관리·측위에 학습 모델을 적용 → 피드백 부담 감소와 빔 선택 정확도 향상.
 2. XR 인지 스케줄링 : 프레임 주기와 트래픽 크기 특성을 스케줄러에 반영 → XR 트래픽의 지터 억제와 안정적 화질 유지.
-3. RedCap (Reduced Capability) : 대역폭·안테나 수를 줄인 경량 단말 규격 → IoT 단말의 원가와 전력 소모 절감.
-4. NTN (Non-Terrestrial Network) 고도화 : 위성·고고도 플랫폼과의 연동 규격 강화 → 지상망 음영 지역의 커버리지 보완.
-5. NES (Network Energy Savings) : 트래픽 부하에 따른 기지국 절전 동작 → 운영 전력비 절감.
-6. 사이드링크(Sidelink) 발전 : 단말 간 직접 통신 기능의 강화 → 차량 협력 주행과 무인 이동체 통신의 지연 단축.
+3. 저전력·경량 단말 지원 : RedCap (Reduced Capability)으로 대역폭·안테나 수를 줄인 경량 단말 규격을 제공하고, NES (Network Energy Savings)로 트래픽 부하에 따른 기지국 절전을 적용 → IoT 단말의 원가·전력과 기지국 운영 전력비 절감.
+4. NTN (Non-Terrestrial Network) 고도화 : 위성·고고도 플랫폼과의 연동 규격을 강화 → 지상망 음영 지역의 커버리지 보완.
+5. 사이드링크(Sidelink) 발전 : 단말 간 직접 통신 기능을 강화 → 차량 협력 주행과 무인 이동체 통신의 지연 단축.
 
 ## Ⅲ. 5G-Advanced의 구조 (흐름)
 

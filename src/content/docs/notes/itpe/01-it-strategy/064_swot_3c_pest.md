@@ -21,7 +21,7 @@ extra:
 ## Ⅰ. 경영환경 분석의 개요
 
 - 핵심 요약 : SWOT·3C·PEST는 환경을 수준별로 구조화하는 상호보완 분석 프레임워크.
-- 3C (Customer, Competitor, Company)는 고객·경쟁자·자사의 시장 구도 분석 기법이며, SWOT은 내부 강점과 외부 기회·위협을 통합하는 요인 분석 기법이다.
+- 개념 : SWOT (Strengths, Weaknesses, Opportunities, Threats)은 내부 강점·약점과 외부 기회·위협을, 3C (Customer, Competitor, Company)는 고객·경쟁자·자사의 시장 구도를, PEST (Political, Economic, Social, Technological)는 정치·경제·사회·기술 환경을 분석하는 경영환경 분석 프레임워크이다.
 - 배경 및 필요성 : 환경 변화의 가속과 분석 없는 직관 판단의 실패 비용 확대 → 항목 누락·중복 없는 구조화된 분석 필요.
 - 주요 목적 : 기회·위협과 강점·약점의 연결로 전략 방향 수립과 우선 전략과제 (전략 실행을 위해 선정하는 핵심 과제) 도출.
 

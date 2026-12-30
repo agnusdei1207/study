@@ -33,9 +33,8 @@ extra:
 1. 거버넌스 (GV, Govern) : 조직 맥락과 위험 선호도(Risk Appetite)를 정하고 역할, 정책, 공급망 위험을 관리 → 기술 기능의 방향과 예산을 통제.
 2. 식별 (ID, Identify) : 자산, 공급망 파트너, 위험과 취약점을 전사 차원에서 가시화 → 보호 대상의 범위 확정.
 3. 보호 (PR, Protect) : 신원 및 접근 관리 (IAM, Identity and Access Management)와 데이터 보안으로 공격 표면 축소.
-4. 탐지 (DE, Detect) : 보안 정보 및 이벤트 관리 (SIEM, Security Information and Event Management)과 EDR(Endpoint Detection and Response)로 비인가 접근을 실시간 감지.
-5. 대응 (RS, Respond) : 침해 시 통제된 절차에 따라 시스템을 격리하고 피해 확산을 차단하며 이해관계자와 소통.
-6. 복구 (RC, Recover) : 비즈니스 연속성 계획 (BCP, Business Continuity Plan)에 따라 정상 상태로 회복하고 교훈을 반영.
+4. 탐지 (DE, Detect) : 보안 정보 및 이벤트 관리 (SIEM, Security Information and Event Management)와 EDR(Endpoint Detection and Response)로 비인가 접근을 실시간 감지.
+5. 대응·복구 : 침해 시 통제된 절차에 따라 시스템을 격리하고 피해 확산을 차단하며, 비즈니스 연속성 계획 (BCP, Business Continuity Plan)에 따라 정상 상태로 회복하고 교훈을 반영 → 사고 대응과 업무 연속성 확보.
 
 ## Ⅲ. NIST CSF 2.0 및 거버넌스(Govern) 기능의 구조 (흐름)
 

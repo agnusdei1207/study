@@ -34,12 +34,11 @@ extra:
 
 - 핵심 요약 : 주파수 확장과 지능형 제어, 3차원 망 구성이 용량·커버리지·자율성의 동시 향상으로 이어지는 구조.
 
-1. 테라헤르츠 (THz, Terahertz) 대역 활용 : 100GHz 이상의 광대역 자원 사용 → 초대용량 전송과 고해상도 감지의 가능성 확보.
-2. 지능형 반사 표면 (RIS, Reconfigurable Intelligent Surface) : 반사체의 위상을 능동 제어해 전파 경로를 조정 → 음영 지역 커버리지 보완.
-3. 극대규모 안테나 (ELAA, Extremely Large Aperture Array) : 수천 소자 규모의 안테나 배열로 좁은 빔 형성 → 고주파 경로 손실의 보상.
-4. AI 네이티브 네트워크 : 무선 제어와 망 운영 전 계층에 학습 기능 내재화 → 자원 배분·장애 대응의 자율성 향상.
-5. 통신-감지 일체화 (ISAC, Integrated Sensing and Communication) : 하나의 신호로 통신과 객체 감지를 동시 수행 → 하드웨어 중복 감소와 환경 인지 기능 획득.
-6. 보안 강화 기술 : 양자 암호키 분배 (QKD, Quantum Key Distribution)와 포스트 양자 암호 (PQC, Post-Quantum Cryptography) 적용 연구 → 양자컴퓨터 시대의 장기 보안성 확보.
+1. 테라헤르츠 대역·지능형 반사 표면 : 100GHz 이상 테라헤르츠 (THz, Terahertz) 대역으로 초대용량 전송·고해상도 감지의 가능성을 확보하고, 지능형 반사 표면 (RIS, Reconfigurable Intelligent Surface)으로 반사 위상을 제어해 음영 지역을 보완 → 용량과 커버리지 동시 확대.
+2. 극대규모 안테나 (ELAA, Extremely Large Aperture Array) : 수천 소자 규모의 안테나 배열로 좁은 빔을 형성 → 고주파 경로 손실 보상.
+3. AI 네이티브 네트워크 : 무선 제어와 망 운영 전 계층에 학습 기능을 내재화 → 자원 배분·장애 대응의 자율성 향상.
+4. 통신-감지 일체화 (ISAC, Integrated Sensing and Communication) : 하나의 신호로 통신과 객체 감지를 동시 수행 → 하드웨어 중복 감소와 환경 인지 기능 획득.
+5. 보안 강화 기술 : 양자 암호키 분배 (QKD, Quantum Key Distribution)와 포스트 양자 암호 (PQC, Post-Quantum Cryptography) 적용을 연구 → 양자컴퓨터 시대의 장기 보안성 확보.
 
 ## Ⅲ. 6G의 구조 (흐름)
 

@@ -32,16 +32,9 @@ extra:
 
 1. 몰입형 통신 (Immersive Communication) : XR급 대역폭·지연 요구의 표준 반영 → 초실감 서비스의 표준적 수용.
 2. 초신뢰 저지연 통신 (HRLLC, Hyper Reliable and Low-Latency Communication) : 결정론적 지연 보장 요구 → 미션 크리티컬 제어의 기반.
-3. 대규모 통신 (Massive Communication) : 밀집 기기 연결 요구 → 대규모 센서망의 수용.
-4. 유비쿼터스 연결 (Ubiquitous Connectivity) : 비지상망(NTN, Non-Terrestrial Network) 포함 연결 요구 → 음영 지역의 연결 확대.
-5. AI와 통신 (AI and Communication) : AI 자원과의 연계 요구 → 지능형 서비스의 표준 기반.
-6. 통신·센싱 통합 (ISAC, Integrated Sensing and Communication) : 통신 신호의 환경 감지 활용 → 망의 인지 기능 내장.
-
-- 설계 원칙 : 표준 전 단계에 부여되는 네 가지 공통 원칙.
-  1. 지속가능성 (Sustainability)
-  2. 보안과 복원력 (Security and Resilience)
-  3. 미연결 지역의 연결 (Connecting the Unconnected)
-  4. 유비쿼터스 지능 (Ubiquitous Intelligence)
+3. 대규모 통신·유비쿼터스 연결 : 밀집 기기 연결(Massive Communication)과 비지상망(NTN, Non-Terrestrial Network) 포함 연결 요구를 함께 반영 → 대규모 센서망과 음영 지역 연결을 동시에 확대.
+4. AI와 통신·통신·센싱 통합 : AI 자원 연계(AI and Communication)와 통신 신호의 환경 감지(ISAC, Integrated Sensing and Communication)를 결합 → 지능형 서비스와 망 인지 기능의 표준 기반 확보.
+5. 설계 원칙 : 지속가능성 (Sustainability), 보안과 복원력 (Security and Resilience), 미연결 지역의 연결 (Connecting the Unconnected), 유비쿼터스 지능 (Ubiquitous Intelligence) → 표준 전 단계에 공통 기준 부여.
 
 ## Ⅲ. 6G 표준화와 IMT-2030의 구조 (흐름)
 
