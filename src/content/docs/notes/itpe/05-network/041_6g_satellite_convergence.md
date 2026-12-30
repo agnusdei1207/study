@@ -22,7 +22,7 @@ extra:
 
 ## Ⅰ. 6G·위성통신 융합의 개요
 
-- 핵심 요약 : 지상망에 위성과 고고도 플랫폼 계층을 통합해 우주·공중·지상을 단일 체계로 잇는 3차원 통합망.
+- 핵심 요약 : 6G·위성통신 융합은 지상망의 연장이 아니라 우주·공중·지상을 하나의 제어 체계로 묶는 네트워크 구조의 전환.
 - 개념 : 지상 이동통신망에 비지상망 (NTN, Non-Terrestrial Network)을 통합하여 저궤도(LEO, Low Earth Orbit)·중궤도(MEO, Medium Earth Orbit)·정지궤도(GEO, Geostationary Earth Orbit) 위성과 고고도 플랫폼(HAPS, High-Altitude Platform Station)을 하나의 제어 체계로 묶은 공간·공중·지상 통합망.
 - 배경 및 필요성 : 해양·산악·도서는 지상 기지국만으로 커버리지를 채우기 어려운 음영 지역이고, 도심항공교통(UAM, Urban Air Mobility)과 원격 해상 물류처럼 지상 밖에서도 연결이 유지되어야 하는 수요가 확대되어 3차원 커버리지 체계의 필요가 제기.
 - 주요 목적 :

@@ -21,7 +21,7 @@ extra:
 
 ## Ⅰ. SIEM의 개요
 
-- 핵심 요약 : 여러 시스템의 로그를 한곳에 모아 상관분석으로 위협을 찾아내는 중앙 집중형 보안 관제 플랫폼.
+- 핵심 요약 : SIEM은 흩어진 로그를 하나의 관제 시야로 묶어 공격의 흐름을 보게 하는 플랫폼임.
 - 개념 : 이기종 IT 인프라(서버, 네트워크, 보안 장비, 클라우드, 데이터베이스 등)의 로그와 보안 이벤트를 실시간으로 수집·정규화하고, 상관분석 룰과 기계학습으로 위협을 탐지해 경보하는 SIEM (Security Information and Event Management)의 중앙 플랫폼.
 - 배경 및 필요성 : 방화벽, IPS(Intrusion Prevention System), WAF(Web Application Firewall) 등 개별 장비가 만드는 파편화된 로그로는 침해 공격 경로 (Cyber Kill Chain, 공격의 단계별 흐름 모델)를 한눈에 보기 어려워, 전사 관점의 관제 사각지대를 줄이기 위해 등장.
 - 핵심 목적 : 전사 보안 가시성 일원화, 지능형 지속 위협 (APT, Advanced Persistent Threat)의 상관분석 탐지, 로그 보관 등 법적 요구 준수와 침해 조사 효율화.

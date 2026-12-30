@@ -19,7 +19,7 @@ MongoDB, BSON, 복제셋, 샤딩, 임베딩, 참조, WiredTiger, NoSQL, mongos, 
 
 ## Ⅰ. MongoDB의 개요
 
-- 핵심 요약 : 문서 지향 데이터 모델을 쓰고 수평 확장과 고가용성을 기능으로 갖춘 데이터베이스 제품.
+- 핵심 요약 : MongoDB는 문서 지향 모델과 수평 확장, 고가용성을 갖춘 NoSQL 데이터베이스로, 샤드 키와 모델링 설계가 운영 품질을 좌우함.
 - 개념 : MongoDB는 BSON (Binary JSON) 형식의 문서를 저장하는 NoSQL (Not Only SQL) 데이터베이스의 한 종류임.
 - 배경 및 필요성 : RDBMS (Relational Database Management System, 관계형 데이터베이스 관리 시스템)의 고정 스키마 제약, 구조 변경 빈번 서비스·대규모 트래픽 대응 한계. 유연한 필드 변경과 수평 확장 가능한 저장소 필요.
 - 주요 목적 : 동적 스키마 환경에서 대규모 데이터를 유연하게 저장하고 조회.

@@ -22,7 +22,7 @@ extra:
 
 ## Ⅰ. Ultra Ethernet의 개요
 
-- 핵심 요약 : AI 학습과 고성능 컴퓨팅 클러스터의 통신 부하를 개방형 이더넷으로 처리하기 위한 차세대 고성능 이더넷 규격.
+- 핵심 요약 : Ultra Ethernet은 AI 클러스터의 통신을 개방형 이더넷 위에서 해결하려는 차세대 고성능 전송 규격.
 - 개념 : 리눅스 재단 산하 개방형 컨소시엄인 Ultra Ethernet Consortium (UEC)이 정의하는 고성능 이더넷 전송 규격, 2025년 표준 1.0 공개.
 - 배경 및 필요성 : 대규모 언어 모델(LLM, Large Language Model) 학습에서는 수만 개의 GPU(Graphics Processing Unit)가 올투올 (All-to-All, 모든 노드가 서로 통신하는 패턴) 통신을 수행하고 데이터센터 내부의 이스트-웨스트 트래픽 (East-West Traffic, 서버·가속기 간 수평 방향 트래픽)이 폭증, 단일 생태계 의존의 InfiniBand는 비용 부담, RoCEv2(RDMA over Converged Ethernet v2)는 혼잡 제어·무손실 설정의 한계.
 - 주요 목적 :
