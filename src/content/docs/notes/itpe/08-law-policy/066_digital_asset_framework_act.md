@@ -65,7 +65,8 @@ extra:
 ```
 
 - 금융정보분석원 (FIU, Financial Intelligence Unit)은 이상 징후를 심의하고 수사기관 통보 등 후속 조치를 맡으며, 이상거래 탐지 시스템 (FDS, Fraud Detection System)은 오프체인과 온체인 데이터를 함께 분석함.
-- 2단계 입법은 증권형 토큰을 자본시장법으로, 유틸리티 토큰과 스테이블코인을 기본법으로 나누는 방향이 검토되고 있음.
+- 2단계 입법은 증권형 토큰(STO, Security Token Offering)을 자본시장법으로, 유틸리티 토큰과 스테이블코인을 기본법으로 나누는 방향이 검토되고 있음.
+- 국제 규범 : EU MiCA(Markets in Crypto-Assets Regulation)는 가상자산 발행과 사업자 규율을 정하고, 트래블룰(Travel Rule)은 이전 시 송신·수신자 정보 전달을 요구함.
 
 ## Ⅳ. 1단계 가상자산이용자보호법과 2단계 디지털자산기본법의 비교
 

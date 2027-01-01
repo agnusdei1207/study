@@ -64,7 +64,7 @@ AI 예측 엔진 (발전량·부하 확률 예측)
           - ESS 제어 명령 하달
 ```
 
-- 다변량 시계열 예측 : 기온, 습도, 풍속 등 다차원 기상 변수와 과거 발전량의 비선형 관계를 PatchTST, TFT 같은 트랜스포머 계열 모델로 학습.
+- 다변량 시계열 예측 : 기온, 습도, 풍속 등 다차원 기상 변수와 과거 발전량의 비선형 관계를 PatchTST, Temporal Fusion Transformer (TFT) 같은 트랜스포머 계열 모델로 학습.
 - 강화학습 기반 ESS 제어 : 시간대별 계통한계가격(SMP, System Marginal Price)과 예상 발전량을 입력으로 충방전 시점을 마르코프 결정 과정 (MDP, Markov Decision Process) 문제로 풀어 최적화.
 - 수요 반응 (Demand Response, DR) : 피크 시간대에 냉난방 부하를 조절하도록 지시해 감축분을 가상의 발전량으로 취급.
 

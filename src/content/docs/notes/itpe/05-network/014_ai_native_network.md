@@ -24,7 +24,7 @@ extra:
 - 핵심 요약 : AI 네이티브 네트워크는 AI를 분석 도구에서 망 운영의 제어 구조로 격상시키는 설계 전환임.
 - 개념 : 인공지능(AI, Artificial Intelligence)과 머신러닝(ML, Machine Learning)을 망 운영의 제어 구조 안에 내재화해 사람의 개입을 최소화하는 AI 네이티브 네트워크 (AI-native Network) 설계 방향.
 - 배경 및 필요성 : 네트워크 슬라이싱·빔·토폴로지의 복잡도가 수동 운영과 규칙 기반(Rule-based) 제어의 처리 한계를 넘어서고, 장애 대응의 인력 의존이 품질 병목으로 작동함.
-- 주요 목적 : 제로 터치 운영 (Zero-Touch Operations, 사람 개입 없는 설정·변경·복구), 장애의 선제 감지와 자가 치유(Self-Healing), 운영 품질의 균일화.
+- 주요 목적 : 자율 네트워크 구현을 위한 제로 터치 운영 (Zero-Touch Operations, 사람 개입 없는 설정·변경·복구), 장애의 선제 감지와 자가 치유(Self-Healing), 운영 품질의 균일화.
 
 ## Ⅱ. AI 네이티브 네트워크의 특징 및 장점
 
@@ -65,7 +65,7 @@ L4~L5 : 고도·완전 자율 (제로 터치)
 
 - AIOps (AI for IT Operations) : 관제 데이터를 AI로 분석·예측하는 운영 기반 기술.
 - ETSI ZSM (Zero-touch Service Management) : 서비스 관리의 무인화 프레임워크를 정의한 ETSI 표준 그룹.
-- RIC (RAN Intelligent Controller) : 무선 구간을 지능형 제어 루프에 연결하는 O-RAN(Open Radio Access Network) 플랫폼으로 지능형 무선 운영의 실행 수단.
+- O-RAN RIC (RAN Intelligent Controller) : 무선 구간을 지능형 제어 루프에 연결하는 O-RAN(Open Radio Access Network) 플랫폼으로 지능형 무선 운영의 실행 수단.
 
 ## Ⅳ. AI 네이티브 네트워크와 기존 운영 방식의 비교
 

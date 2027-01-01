@@ -93,7 +93,7 @@ ESTABLISHED
 | 한계 | 원인·영향 | 대응 방안 | 관리 지표 |
 | --- | --- | --- | --- |
 | SYN 플러딩 (SYN Flooding) | 위조 발신지로 SYN만 대량 전송 → 미완결 연결 큐 포화와 정상 접속 거부 | SYN 쿠키 (SYN Cookie, 연결 상태 저장 없이 ISN에 검증값을 넣고 최종 ACK에서 확인), SYN 프록시 | SYN_RCVD 수, 큐 드롭 수 |
-| 수립 왕복 지연 | 최소 1 RTT(Round-Trip Time)에 TLS(Transport Layer Security) 왕복이 추가 → 짧은 트랜잭션의 응답 지연 | 커넥션 풀과 Keep-Alive 재사용, TLS 세션 재개 | 연결 재사용률, TTFB(Time To First Byte) |
+| 수립 왕복 지연 | 최소 1 RTT(Round-Trip Time)에 TLS(Transport Layer Security) 왕복이 추가 → 짧은 트랜잭션의 응답 지연 | 커넥션 풀·Keep-Alive 기반 커넥션 재사용, TLS 세션 재개 | 연결 재사용률, TTFB(Time To First Byte) |
 
 ## Ⅵ. TCP 3-Way Handshake에 대한 기술사적 제언
 

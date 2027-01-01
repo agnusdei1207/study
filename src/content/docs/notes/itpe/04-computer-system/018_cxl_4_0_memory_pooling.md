@@ -20,7 +20,7 @@ extra:
 ## Ⅰ. CXL 4.0 메모리 풀링의 개요
 
 - 핵심 요약 : CXL 메모리 풀링은 메모리 자원의 분리·공유를 통해 데이터센터 용량 활용을 개선하려는 구조.
-- 개념 : CXL (Compute Express Link)은 PCIe 물리 계층을 기반으로 CXL.io, CXL.cache, CXL.mem 프로토콜을 제공하는 상호연결 규격.
+- 개념 : CXL (Compute Express Link)은 PCIe 물리 계층을 기반으로 CXL.io, CXL.cache, CXL.mem 프로토콜을 제공하는 일관성 상호연결 (coherent interconnect) 규격.
 - 배경 및 필요성 : 서버별 메모리 불균형으로 일부 노드는 부족, 일부는 유휴인 비효율.
 - 주요 목적 : 메모리 자원을 유연하게 배치해 활용률과 워크로드 수용량 개선.
 

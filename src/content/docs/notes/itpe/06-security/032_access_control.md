@@ -69,7 +69,7 @@ extra:
 | 단계 | 핵심 질문 | 주요 구현 기술 | 주요 공격 위협 |
 | --- | --- | --- | --- |
 | 식별 | Who are you? | 계정명, 사번, API(Application Programming Interface) 클라이언트 ID | 계정 열거 |
-| 인증 | Prove it! | 비밀번호, OTP(One-Time Password), FIDO2, PKI(Public Key Infrastructure) 인증서 | 무차별 대입, 크리덴셜 스터핑, 피싱 |
+| 인증 | Prove it! | 비밀번호, OTP(One-Time Password), FIDO2, PKI(Public Key Infrastructure) 인증서, 다요소 인증(MFA) | 무차별 대입, 크리덴셜 스터핑, 피싱 |
 | 인가 | What can you do? | ACL(Access Control List), 역할 기반 정책 | 권한 상승, IDOR(Insecure Direct Object Reference) |
 | 책임추적성 | What did you do? | 감사 로그, SIEM(Security Information and Event Management) | 로그 삭제, 감사 기능 비활성화 |
 

@@ -86,8 +86,8 @@ extra:
 | 한계 | 원인·영향 | 대응 방안 | 관리 지표 |
 | --- | --- | --- | --- |
 | 오탐에 따른 과잉 자동 차단 | 정상 결제 게이트웨이나 협력사 IP가 오탐으로 차단되어 서비스 장애 유발 | 핵심 인프라를 화이트리스트에 등록하고, 차단 전 HITL (Human in the Loop) 분석가 승인 단계를 플레이북 분기로 구성 | 오탐 차단 건수, 승인 대기 시간 |
-| 연동 API 변경 | 상용 방화벽과 EDR 업그레이드로 API 스펙이 바뀌면 플레이북 커넥터가 중단됨 | STIX (Structured Threat Information eXpression)·TAXII (Trusted Automated eXchange of Intelligence Information) 등 표준 규격을 채택하고 커넥터를 모듈화 | 커넥터 장애 건수, 플레이북 중단 시간 |
-| 표준 절차 부재 | 사고 대응 절차가 문서화되지 않거나 담당자마다 달라 코드로 옮기지 못하고 프로젝트가 중단됨 | NIST(National Institute of Standards and Technology)의 SP 800-61 침해사고 대응 가이드를 기준으로 전사 SOP를 표준화하고, 반복이 많은 피싱 메일 분석부터 자동화 범위 확대 | 플레이북 적용 사고 유형 수, 수작업 비율 |
+| 연동 API 변경 | 상용 방화벽과 EDR 업그레이드로 API 스펙이 바뀌면 플레이북 커넥터가 중단됨 | STIX/TAXII (Structured Threat Information eXpression, Trusted Automated eXchange of Intelligence Information) 등 표준 규격을 채택하고 커넥터를 모듈화 | 커넥터 장애 건수, 플레이북 중단 시간 |
+| 표준 절차 부재 | 사고 대응 절차가 문서화되지 않거나 담당자마다 달라 코드로 옮기지 못하고 프로젝트가 중단됨 | NIST SP 800-61 (Computer Security Incident Handling Guide, 침해사고 대응 가이드)를 기준으로 전사 SOP를 표준화하고, 반복이 많은 피싱 메일 분석부터 자동화 범위 확대 | 플레이북 적용 사고 유형 수, 수작업 비율 |
 
 ## Ⅵ. SOAR(보안 오케스트레이션·자동화·대응)에 대한 기술사적 제언
 

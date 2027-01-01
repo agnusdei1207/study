@@ -15,7 +15,7 @@ extra:
 
 ## 연관 키워드
 
-- 멀티모달 인터페이스, 모달리티(Modality), 융합(Fusion), 크로스 어텐션(Cross-Attention)
+- 멀티모달 인터페이스, 모달리티(Modality), 융합(Fusion), 교차 어텐션(Cross-Attention)
 - W3C MMI(Multimodal Interaction), 인터랙션 매니저, 시선 체류(Gaze Dwell), 호출어(Wake-word)
 - PTP(Precision Time Protocol), 타임스탬프 동기화, 유령 트리거(False Positive), 계층적 웨이크업
 
@@ -65,7 +65,8 @@ extra:
 인터랙션 매니저가 의도 확정
 ```
 
-- 인터랙션 매니저 (Interaction Manager) : 입력 간 우선순위를 조정하고 대화 상태를 관리하며, W3C의 멀티모달 상호작용 표준 구조를 따른다.
+- 인터랙션 매니저 (Interaction Manager) : 입력 간 우선순위를 조정하고 대화 상태를 관리하며, W3C MMI (Multimodal Interaction) 표준 구조를 따른다.
+- PTP (Precision Time Protocol) : 네트워크를 통해 장치 간 시각을 정밀하게 동기화하는 프로토콜.
 - 교차 어텐션 융합 (Cross-Attention) : 음성 토큰을 질의로, 시각 특징을 키와 값으로 써서 음성이 가리키는 시각 대상을 연결한다.
 - 출력 계층 : 화면 표시, 공간 음향, 햅틱 진동을 상황에 맞춰 고른다.
 

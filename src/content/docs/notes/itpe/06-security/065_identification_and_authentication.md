@@ -73,7 +73,7 @@ extra:
 | 적용 요소 | 지식 (비밀번호) | 지식 + 소유 (SMS, OTP) | 소유 (보안키) + 생체 또는 PIN |
 | AitM(Adversary-in-the-Middle) 프록시 피싱 | 입력 즉시 유출 | 실시간 중계로 일회용 코드 탈취 가능 | 도메인 바인딩으로 차단 |
 | MFA 피로 공격 | 해당 없음 | 취약 (무의식 승인 유도) | 생체·제스처 확인으로 방어 |
-| NIST(National Institute of Standards and Technology) AAL(Authenticator Assurance Level) | AAL1 (단일 요소 기준선) | AAL2 (SMS는 제한적으로만 허용) | AAL3 요건 충족 가능 |
+| NIST AAL (National Institute of Standards and Technology, Authenticator Assurance Level) | AAL1 (단일 요소 기준선) | AAL2 (SMS는 제한적으로만 허용) | AAL3 요건 충족 가능 |
 
 - 선택 기준 : 자산 중요도와 위협 모델에 따라 요구 AAL을 정하고, 외부 노출 서비스일수록 피싱 저항성 요소를 우선 적용.
 

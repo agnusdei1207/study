@@ -101,7 +101,7 @@ extra:
 | :--- | :--- | :--- | :--- |
 | 단일 노드 수직 확장 한계 | 초대규모 데이터에서 하드웨어 스펙이 한계에 도달 | 샤딩 (Sharding, 키 기준으로 데이터를 여러 노드에 분산), NewSQL (분산 SQL 데이터베이스로의 전환), CQRS (Command Query Responsibility Segregation, 명령과 조회 책임의 분리) | 노드별 처리량, 샤드 불균형률 |
 | 객체-관계 임피던스 불일치 (Object-Relational Impedance Mismatch) | 객체지향 모델과 관계형 모델의 구조 차이로 매핑 비용 증가 | 도메인 주도 설계(DDD, Domain-Driven Design) 기반 바운디드 컨텍스트 수립, 폴리글랏 퍼시스턴스 (Polyglot Persistence, 용도별로 저장소를 나누는 방식) 적용 | 매핑 코드 비중, 변경 영향 범위 |
-| 스키마 침식과 기술 부채 | 빠른 출시로 비정규화와 미사용 테이블이 누적 | 메타데이터 저장소(MDR, Metadata Repository)와 데이터 카탈로그의 정례 관리, 데이터 계보(Lineage) 추적 도구 도입 | 미사용 테이블 비율 |
+| 스키마 침식과 기술 부채 | 빠른 출시로 비정규화와 미사용 테이블이 누적 | 메타데이터 저장소(MDR, Metadata Repository) 기반 메타데이터 관리와 데이터 카탈로그의 정례 운영, 데이터 계보(Lineage) 추적 도구 도입 | 미사용 테이블 비율 |
 
 ## Ⅵ. 데이터베이스에 대한 기술사적 제언
 

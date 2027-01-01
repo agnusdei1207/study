@@ -34,7 +34,7 @@ extra:
 1. 생성형 적대 신경망 (GAN, Generative Adversarial Network) : 생성기와 판별기가 경쟁하며 사실적인 얼굴을 만듦 → 육안 구별이 어려운 합성물 생산.
 2. 음성 복제 : 소량의 음성 샘플에서 화자 임베딩을 추출해 TTS(Text-to-Speech)로 목소리를 재현 → 보이스피싱과 사칭 위험 증가.
 3. 생체 신호 탐지 : 살아 있는 사람의 얼굴 혈류 변화는 모사가 어렵다는 점을 이용해 rPPG(remote Photoplethysmography) 기반으로 판별 → 픽셀 분석을 넘는 근거 확보.
-4. C2PA (Coalition for Content Provenance and Authenticity, 콘텐츠 출처 및 진위 연합) 표준 : 촬영과 생성 시점에 암호학적 서명을 붙여 출처를 증명 → 사후 탐지의 한계를 보완.
+4. C2PA (Coalition for Content Provenance and Authenticity, 콘텐츠 출처 및 진위 연합) 표준 : 촬영과 생성 시점에 암호학적 서명을 붙여 콘텐츠 출처 증명을 수행 → 사후 탐지의 한계를 보완.
 
 ## Ⅲ. 딥페이크의 구조 (흐름)
 

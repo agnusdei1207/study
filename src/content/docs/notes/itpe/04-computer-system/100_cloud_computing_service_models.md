@@ -23,7 +23,7 @@ extra:
 ## Ⅰ. 클라우드 컴퓨팅 서비스 모델의 개요
 
 - 핵심 요약 : 서비스 모델 선택은 기술 선택이 아니라 관리 책임의 위임 수준을 정하는 계약 행위.
-- 개념 : 미국 국립표준기술연구원(NIST, National Institute of Standards and Technology)의 SP 800-145가 정의한 분류로, IaaS (Infrastructure as a Service), PaaS (Platform as a Service), SaaS (Software as a Service)의 세 모델이 관리 대상 계층을 달리하는 제공 방식.
+- 개념 : 미국 국립표준기술연구원(NIST, National Institute of Standards and Technology)의 NIST SP 800-145가 정의한 분류로, IaaS (Infrastructure as a Service), PaaS (Platform as a Service), SaaS (Software as a Service)의 세 모델이 관리 대상 계층을 달리하는 제공 방식.
 - 배경 및 필요성 : 서버부터 애플리케이션까지 전 계층을 자체 운영하던 구조에서 핵심 업무 집중을 위해 관리를 위임하면서, 어디까지 위임하고 어디를 남길지의 경계 정의가 핵심 쟁점으로 등장.
 - 주요 목적 : 책임 공백과 중복의 제거, 위임 수준에 맞는 계약과 보증 체계 수립, 비핵심 운영 부담의 이양.
 

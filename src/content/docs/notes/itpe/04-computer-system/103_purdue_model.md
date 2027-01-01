@@ -25,7 +25,7 @@ extra:
 - 핵심 요약 : 퍼듀 모델은 계층과 산업용 DMZ로 IT와 OT의 경계를 세우는 참조 모델이며 융합 환경에서는 제로 트러스트와 단방향 통제로 보강이 필요.
 - 개념 : 공장 자동화, 발전, 정유 등 산업제어시스템 (ICS, Industrial Control System) 환경을 Level 0부터 Level 5까지 구조화하고 계층 간 신뢰 경계를 정의하는 퍼듀 모델 (Purdue Model)로, ISA-95의 기업·제조 통합 체계를 기반으로 함.
 - 배경 및 필요성 : 폐쇄망으로 운영되던 제어 설비가 스마트 팩토리, 산업용 사물인터넷(IIoT, Industrial Internet of Things), 클라우드 분석과 연결되며 외부 위협에 노출되어 계층적 방어 기준이 필요.
-- 주요 목적 : 제어망(OT, Operational Technology)과 업무망(IT, Information Technology) 사이 경계 수립, 산업용 DMZ를 통한 위험 격리, 실시간 제어의 무결성과 공정 가용성 보장.
+- 주요 목적 : 제어망(운영기술, OT, Operational Technology)과 업무망(IT, Information Technology) 사이 경계 수립, 산업용 DMZ를 통한 위험 격리, 실시간 제어의 무결성과 공정 가용성 보장.
 
 ## Ⅱ. 퍼듀 모델의 특징 및 장점
 

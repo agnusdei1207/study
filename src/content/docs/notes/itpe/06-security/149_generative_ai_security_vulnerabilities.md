@@ -35,6 +35,7 @@ extra:
 2. 데이터 의존성 : 학습 데이터와 RAG (Retrieval-Augmented Generation) 검색 문서가 모델 행동을 바꿈 → 학습 데이터 오염 (Training Data Poisoning)이 장기 백도어로 이어질 수 있음.
 3. 출력의 실행성 : 모델 응답이 브라우저나 데이터베이스 명령으로 전달 → 불안전한 출력 처리 (Insecure Output Handling)가 원격 코드 실행으로 이어짐.
 4. 에이전트 권한 : 모델이 API (Application Programming Interface)를 직접 호출하면 과도한 자율성 (Excessive Agency)으로 파괴적 작업이 일어날 수 있음 → 권한 최소화가 필요.
+5. 벡터·임베딩 취약점 : RAG 지식베이스의 임베딩 벡터가 오염되거나 접근 통제 없이 검색되면 간접 인젝션과 정보 유출로 이어질 수 있음 → 지식베이스 접근 통제와 문서 검증 필요.
 
 ## Ⅲ. 생성형 AI 보안취약점의 구조 (흐름)
 

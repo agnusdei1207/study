@@ -83,7 +83,7 @@ extra:
 
 - 핵심 요약 : 서비스 간 상호 인증, 인터넷 코어의 경로와 이름 검증, 감사 증적의 변조 탐지를 함께 설계하는 것이 변조와 위조를 구조적으로 차단하는 방향계열.
 - 마이크로서비스 간 통신에는 클라이언트와 서버가 서로의 인증서를 검증하는 상호 TLS(mTLS)를 기본으로 적용하여, 내부망에서 주입되는 위조 패킷을 차단하는 것이 필요.
-- DNS 캐시 포이즈닝을 막기 위해 DNSSEC 서명을 도입하고, BGP(Border Gateway Protocol) 하이재킹을 막기 위해 RPKI(Resource Public Key Infrastructure) 기반 경로 검증을 구축하는 것이 인터넷 코어 차원의 기본 방어가 된.
+- DNS 포이즈닝(DNS 캐시 포이즈닝)을 막기 위해 DNSSEC 서명을 도입하고, BGP(Border Gateway Protocol) 하이재킹을 막기 위해 RPKI(Resource Public Key Infrastructure) 기반 경로 검증을 구축하는 것이 인터넷 코어 차원의 기본 방어가 된.
 - 설정 로그와 접근 기록, 전자 계약 데이터는 해시를 블록체인에 기록하는 방식으로 앵커링하여, 사후 변조 시도를 증명할 수 있게 하는 편이 바람직.
 
 ## Ⅶ. 결론

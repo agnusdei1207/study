@@ -16,7 +16,7 @@ extra:
 ## 연관 키워드
 
 - 비대칭키 암호화(Asymmetric Key Encryption), 공개키 암호(Public Key Cryptography), 공개키, 개인키
-- 키 배송 문제(Key Distribution), 부인방지(Non-repudiation), 디지털 서명, 하이브리드 암호화(Hybrid Encryption)
+- 키 배송 문제(Key Distribution), 부인방지(Non-repudiation), 전자서명(Digital Signature), 하이브리드 암호화(Hybrid Encryption)
 - RSA, ECC(Elliptic Curve Cryptography), 디피-헬만(DH), ML-KEM, 쇼어 알고리즘(Shor's Algorithm), 암호 민첩성(Crypto-Agility)
 - 공개키 기반구조(PKI, Public Key Infrastructure), 중간자 공격(MitM, Man-in-the-Middle)
 
@@ -34,7 +34,7 @@ extra:
 1. 공개키 배포 : 공개키는 공개 채널로 배포해도 안전 → 사용자 수가 늘어도 키 배송 경로를 따로 만들 필요가 없음.
 2. 개인키 독점 : 개인키로만 서명과 복호화를 수행 → 서명자 식별과 부인방지의 근거 확보.
 3. 수학적 난제 기반 : 소인수분해나 이산대수 같은 역연산이 고전 컴퓨터에서 현실적으로 어려움 → 공개키로부터 개인키를 추론하기 어려움.
-4. 키 교환 : 공개 파라미터를 주고받아 양측이 같은 공유 비밀을 계산 → 대칭 세션키를 안전하게 설정.
+4. 키 교환 : 디피-헬만(DH, Diffie-Hellman) 방식으로 공개 파라미터를 주고받아 양측이 같은 공유 비밀을 계산 → 대칭 세션키를 안전하게 설정.
 
 ## Ⅲ. 비대칭키 암호화의 구조 (흐름)
 

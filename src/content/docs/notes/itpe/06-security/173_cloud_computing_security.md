@@ -31,7 +31,7 @@ extra:
 - 핵심 요약 : 보안 설정을 코드로 관리하고 네 영역을 하나의 플랫폼에서 보므로, 설정 오류와 권한 과잉을 배포 전후 모두에서 잡을 수 있음.
 
 1. CSPM (Cloud Security Posture Management, 클라우드 설정 상태를 상시 감사하는 자세 관리) : 공개된 스토리지나 개방된 보안 그룹을 탐지 → 설정 오류로 인한 노출 기간 단축.
-2. CIEM (Cloud Infrastructure Entitlement Management, 클라우드 권한을 식별하고 회수하는 관리) : 미사용 권한과 권한 상승 경로를 제거 → 과잉 권한 악용 차단.
+2. CIEM (Cloud Infrastructure Entitlement Management, 클라우드 권한을 식별하고 회수하는 관리) : 미사용 권한과 권한 상승 경로를 제거 → 최소 권한 원칙에 따른 과잉 권한 악용 차단.
 3. CWPP (Cloud Workload Protection Platform, 가상머신·컨테이너 등 실행 중 워크로드 보호) : 런타임 행위와 파일 무결성을 감시 → 익스플로잇과 랜섬웨어 조기 차단.
 4. Shift-Left (배포 전 단계로 보안 점검을 앞당기는 방식) : Terraform과 매니페스트를 빌드 단계에서 정적 검사 → 결함 수정 비용 절감.
 

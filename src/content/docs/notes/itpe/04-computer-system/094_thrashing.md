@@ -15,14 +15,14 @@ extra:
 
 ## 연관 키워드
 
-- 스래싱(Thrashing), 성능 운영(Performance Operations), PSI(Pressure Stall Information), 스와핑(Swapping)
-- 페이지 부재(Page Fault), 백분위(Percentile), OOM(Out of Memory) Killer, 축출(Eviction)
+- 스래싱(Thrashing), 성능 운영, PSI(Pressure Stall Information), 스와핑(Swapping)
+- 페이지 부재(Page Fault), 백분위(Percentile), OOM Killer(Out of Memory), 축출(Eviction)
 - 용량 계획(Capacity Planning), 워크로드 격리(Workload Isolation), 표준 운영 절차(SOP, Standard Operating Procedure)
 
 ## Ⅰ. 스래싱의 개요
 
 - 핵심 요약 : 스래싱 운영 관리는 붕괴 조짐을 지표로 먼저 듣고 절차로 끝내는 사전 대응 체계임.
-- 개념 : 메모리 부족으로 페이지 교체·스와핑 (Swapping) 활동이 연산을 잠식해 시스템 처리량이 급락하는 상태를, 관측·진단·완화의 운영 흐름으로 다루는 관리 활동.
+- 개념 : 메모리 부족으로 페이지 교체·스와핑 (Swapping) 활동이 연산을 잠식해 시스템 처리량이 급락하는 상태를, 관측·진단·완화의 성능 운영 흐름으로 다루는 관리 활동.
 - 배경 및 필요성 : 스래싱은 서버 전체의 응답을 동시에 느려지게 해 관리자 접속조차 어렵게 만들므로, 사후 대응이 아닌 지표 기반의 사전 탐지 체계가 필요함.
 - 주요 목적 : 탐지 지표의 선정, 붕괴 진행의 모니터링, 단계별 해소 절차의 표준화로 장애 시간 최소화.
 
@@ -64,7 +64,7 @@ extra:
 ```
 
 - 구성요소 : 수집 에이전트, 임계값 정책, 알림 체계, 완화 조치 목록, 사후 분석 절차의 다섯 요소로 운영 체계 구성.
-- 이벤트 근거 : OOM (Out of Memory) Killer의 강제 종료와 컨테이너 축출 (Eviction) 기록은 붕괴 확정의 사고 판정 근거로 사용함.
+- 이벤트 근거 : OOM Killer(Out of Memory)의 강제 종료와 컨테이너 축출 (Eviction) 기록은 붕괴 확정의 사고 판정 근거로 사용함.
 
 ## Ⅳ. 스래싱 탐지 지표의 비교
 

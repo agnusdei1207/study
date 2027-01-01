@@ -15,7 +15,7 @@ extra:
 
 ## 연관 키워드
 
-- CISO, 정보보호 최고책임자, CIO, CPO, ISMS, 정보통신망법
+- CISO, 최고정보보호책임자, CIO, CPO, ISMS, 정보통신망법
 - 견제와 균형, 배포 거부권, 비즈니스 촉진자, DevSecOps
 - vCISO, FAIR, AI 거버넌스, 총알받이
 

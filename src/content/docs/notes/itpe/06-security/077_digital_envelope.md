@@ -70,7 +70,7 @@ extra:
 | 핵심 보안 목적 | 데이터 기밀성 | 신원 인증, 무결성, 부인방지 | 기밀성, 무결성, 인증, 부인방지 |
 | 사용되는 키 | 수신자의 공개키와 개인키 | 송신자의 개인키와 공개키 | 송신자 개인키와 수신자 공개키 |
 | 처리 대상 | 대칭 세션키 | 메시지 해시값 | 해시값(서명)과 본문 및 세션키(봉투) |
-| 표준 프로토콜 | PKCS(Public Key Cryptography Standards) #7 EnvelopedData | PKCS #7 SignedData | S/MIME, OpenPGP |
+| 표준 프로토콜 | PKCS #7 EnvelopedData (Public-Key Cryptography Standards #7) | PKCS #7 SignedData | S/MIME, OpenPGP |
 | 한계 | 송신자 인증 불가, 위조 메시지 가능 | 본문이 평문으로 노출 | 서명과 암호화 연산 부담 증가 |
 
 - 선택 기준 : 본문 보호만 필요하면 전자봉투, 발신 사실과 무결성만 필요하면 전자서명, 두 요구가 함께 있으면 서명 후 봉투 구조를 사용함.

@@ -22,16 +22,16 @@ extra:
 
 - 핵심 요약 : 격리수준은 동시 실행의 이상과 비용 사이의 계약이며 제품별 구현과 업무 규칙을 함께 확인해야 함.
 - 개념 : 동시 트랜잭션이 서로의 미완료·변경 데이터를 어느 정도 관찰할 수 있는지 정하는 동시성 보장 수준(트랜잭션 격리 수준, Transaction Isolation Level).
-- 배경 및 필요성 : 완전 직렬화는 정확하지만 성능비용이 있고 낮은 격리는 이상 현상 위험을 높임.
+- 배경 및 필요성 : 직렬화 가능성 보장은 정확하지만 성능비용이 있고 낮은 격리는 이상 현상 위험을 높임.
 - 주요 목적 : 업무 정합성과 처리량 요구에 맞는 동시 실행 허용범위 결정.
 
 ## Ⅱ. 트랜잭션 격리 수준의 특징 및 장점
 
 - 핵심 요약 : Read Uncommitted·Read Committed·Repeatable Read·Serializable는 더티 읽기·반복 읽기·팬텀 읽기 등 이상 현상과 성능 사이의 균형을 조절하는 트랜잭션 격리 모델.
 
-1. Read Uncommitted : 커밋 전 데이터 읽기 가능 → 더티 읽기 위험.
-2. Read Committed : 커밋된 값만 읽음 → 반복 읽기 값은 달라질 수 있음.
-3. Repeatable Read·Serializable : 보장 강화 → 팬텀·직렬화 충돌 및 대기 주의.
+1. Read Uncommitted : 커밋 전 데이터 읽기 가능 → 더티 읽기(Dirty Read) 위험.
+2. Read Committed : 커밋된 값만 읽음 → 반복 읽기(Non-repeatable Read) 값은 달라질 수 있음.
+3. Repeatable Read·Serializable : 보장 강화 → 팬텀(Phantom)·직렬화 충돌 및 대기 주의.
 
 ## Ⅲ. 트랜잭션 격리 수준의 구조 (흐름)
 

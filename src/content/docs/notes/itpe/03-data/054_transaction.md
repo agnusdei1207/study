@@ -32,7 +32,7 @@ extra:
 
 1. Atomicity : 전체 성공 또는 전체 롤백 → 부분 반영 방지.
 2. Consistency : 제약·업무 불변조건 보존 → 유효 상태 전이.
-3. Isolation·Durability : 동시성 격리와 커밋 결과 영속화 → 장애 시 원자적 복구 가능.
+3. Isolation(격리성)·Durability(지속성) : 동시성 격리와 커밋 결과 영속화 → 장애 시 원자적 복구 가능.
 
 ## Ⅲ. 트랜잭션의 구조 (흐름)
 

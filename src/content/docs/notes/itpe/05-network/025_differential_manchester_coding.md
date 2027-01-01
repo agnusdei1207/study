@@ -64,7 +64,7 @@ extra:
 전송 매체 (차폐 트위스트 페어)
 ```
 
-- IEEE(Institute of Electrical and Electronics Engineers) 802.5 토큰링 (Token Ring)이 대표 적용 사례. 토큰 순환 시간의 예측성이 서비스 품질의 전제이므로, 클록이 끊기지 않는 자기 동기 코딩이 필수 조건.
+- 대표 적용 사례는 IEEE(Institute of Electrical and Electronics Engineers)의 IEEE 802.5 토큰링 (Token Ring)이다. 토큰 순환 시간의 예측성이 서비스 품질의 전제이므로, 클록이 끊기지 않는 자기 동기 코딩이 필수 조건.
 
 ## Ⅳ. NRZ, 맨체스터, 차동 맨체스터의 비교
 

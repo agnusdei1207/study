@@ -95,7 +95,7 @@ TCP 포트 502 전송
 
 - 핵심 요약 : 현장 계층은 Modbus를 유지하되 상위 계층 전환·구간 보안·격리를 제도화하는 방향.
 
-1. OT 보안 담당 조직 : IEC(International Electrotechnical Commission) 62443 기준의 위험 평가를 Modbus 통신 구간에 수행하고 목표 보안 수준에 맞춘 통제 설계.
+1. OT 보안 담당 조직 : IEC 62443 (국제전기기술위원회, International Electrotechnical Commission) 기준의 위험 평가를 Modbus 통신 구간에 수행하고 목표 보안 수준에 맞춘 통제 설계.
 2. 시스템 설계 조직 : 현장 입출력은 Modbus를 유지하고 MES(Manufacturing Execution System)·SCADA(Supervisory Control and Data Acquisition)·클라우드 연동 구간은 OPC UA 변환 계층을 두는 이중 구조 설계.
 3. 네트워크 운영 조직 : 레거시 RTU·TCP 구간의 세그먼트 분리와 단방향 게이트웨이 배치로 외부 유출 경로 차단.
 

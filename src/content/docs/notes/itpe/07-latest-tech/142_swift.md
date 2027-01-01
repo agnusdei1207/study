@@ -23,7 +23,7 @@ extra:
 
 - 핵심 요약 : SWIFT 금융 메시징은 송금 지시를 표준 데이터와 추적 식별자로 연결해 국경 간 결제를 투명하게 만드는 금융 인프라임.
 - 개념 : 외환 송금과 신용장 등 금융 거래 지시를 기밀성과 무결성을 갖춰 중계하는 금융 메시징 (Financial Messaging) 네트워크로, SWIFT(Society for Worldwide Interbank Financial Telecommunication)가 운영하는 망(SWIFTNet)이 대표적임.
-- 배경 및 필요성 : 기존 MT (Message Type) 전문은 고정 필드 기반 텍스트라 데이터 표현력에 한계가 있어, 구조화된 XML 기반 ISO 20022 (International Organization for Standardization 20022) MX 전문으로의 전환이 진행됨. SWIFT 발표 기준 MT와 MX의 공존 기간은 2025년 11월 22일에 끝났으며, 전환 과정에서는 데이터 절단과 레거시 매핑 오류를 막는 변환 검증이 필요함.
+- 배경 및 필요성 : 기존 MT (Message Type) 전문은 고정 필드 기반 텍스트라 데이터 표현력에 한계가 있어, 구조화된 XML 기반 ISO 20022 (International Organization for Standardization 20022) MX 전문으로의 전환이 진행됨. SWIFT 발표 기준 MT와 MX의 공존 기간은 2025년 11월 22일에 끝났으며, 전환 과정에서는 데이터 절단과 레거시 매핑 오류를 막는 변환 검증이 필요함. 실시간 총액결제 (RTGS, Real-Time Gross Settlement) 같은 결제 인프라도 이 표준 전환의 대상이다.
 - 주요 목적 : 국가별로 다른 금융 시스템 간 상호운용성 확보, 송금 처리의 자동화(STP, Straight-Through Processing), 결제 위험 축소.
 
 ## Ⅱ. SWIFT 금융 메시징의 특징 및 장점
@@ -78,12 +78,12 @@ gpi 엔드투엔드 추적
 
 ## Ⅴ. SWIFT 금융 메시징의 한계와 방안
 
-- 핵심 요약 : 변환 과정의 데이터 절단, 로컬 게이트웨이 침해, 국가별 규제 차이를 무손실 변환과 보안 통제, 표준 스키마 준수로 관리.
+- 핵심 요약 : 변환 과정의 메시지 절단, 로컬 게이트웨이 침해, 국가별 규제 차이를 무손실 변환과 보안 통제, 표준 스키마 준수로 관리.
 
 | 한계 | 원인·영향 | 대응 방안 | 관리 지표 |
 | --- | --- | --- | --- |
 | MT-MX 변환 중 데이터 절단 | 인라인 변환에서 구조화 필드가 잘려 감사 추적이 불완전해짐 | SWIFT Transaction Manager를 통한 변환 데이터 복원, 코어뱅킹의 네이티브 ISO 20022 모델 전환 | 변환 오류 건수 |
-| 로컬 게이트웨이 침해 | 2016년 방글라데시 중앙은행 사건처럼 금융기관 로컬 시스템이 뚫려 위조 전문이 승인될 위험 | CSP (Customer Security Programme) 통제 준수, MFA(Multi-Factor Authentication) 다단계 인증, HSM 물리 격리 | 비정상 전문 탐지 건수 |
+| 로컬 게이트웨이 침해 | 2016년 방글라데시 중앙은행 사건처럼 금융기관 로컬 시스템이 뚫려 위조 전문이 승인될 위험 | CSCF (Customer Security Controls Framework) 기반 CSP (Customer Security Programme) 통제 준수, MFA(Multi-Factor Authentication) 다단계 인증, HSM 물리 격리 | 비정상 전문 탐지 건수 |
 | 국가별 규제 차이에 따른 지연 | 기관마다 다른 검증 규칙으로 반송과 거래 지연 발생 | CBPR+ (Cross-Border Payments and Reporting Plus) 및 PMPG (Payments Market Practice Group) 표준 스키마 준수, 사전 유효성 검사기 도입 | 반송률 |
 
 ## Ⅵ. SWIFT 금융 메시징에 대한 기술사적 제언

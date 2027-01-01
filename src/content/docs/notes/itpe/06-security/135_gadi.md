@@ -38,8 +38,9 @@ extra:
 ## Ⅲ. GADI의 구조 (흐름)
 
 - 핵심 요약 : 발급, 자격증명 제시, 검증으로 이어지는 신뢰 흐름에서 각 단계의 신뢰 근거를 구분해 확인해야 하는 구조.
-- DID (Decentralized Identifier) : 식별자와 검증 방법을 연결하는 W3C 표준이며, 블록체인을 요구하지 않음.
-- VC (Verifiable Credential) : 발급자, 보유자, 검증자 사이에서 자격 정보를 표현하는 모델.
+- DID (탈중앙 식별자, Decentralized Identifier) : 식별자와 검증 방법을 연결하는 W3C 표준이며, 블록체인을 요구하지 않음.
+- VC (검증 가능한 자격증명, Verifiable Credential) : 발급자, 보유자, 검증자 사이에서 자격 정보를 표현하는 모델.
+- 디지털 주소 (Digital Address) : GADI가 신원 체계 간 연결을 위해 제시하는 주소 개념.
 
 ```text
 [ 신원 연결 흐름 ]

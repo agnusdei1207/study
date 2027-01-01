@@ -90,7 +90,7 @@ extra:
 | 한계 | 원인·영향 | 대응 방안 | 관리 지표 |
 | --- | --- | --- | --- |
 | 타임스톰프 (Timestomp) 시각 조작 | 악성 파일의 MFT 시각을 정상 파일과 같게 바꿔 시계열 정렬 회피 | $STANDARD_INFORMATION과 $FILE_NAME 타임스탬프 불일치 탐지, $UsnJrnl과 대조 | 불일치 탐지 건수 |
-| SSD(Solid-State Drive)의 TRIM 명령에 따른 증거 소멸 | 삭제 후 TRIM으로 셀이 초기화되어 카빙 복구 가능성이 크게 낮아짐 | MFT 메타데이터 우선 분석, VSS(Volume Shadow Copy Service) 스냅샷과 메모리 덤프 선제 수집 | 증거 수집 소요 시간 |
+| SSD(Solid-State Drive)의 TRIM 명령에 따른 증거 소멸 | 삭제 후 TRIM으로 셀이 초기화되어 카빙 복구 가능성이 크게 낮아짐 | SSD TRIM 이후에는 MFT 메타데이터 우선 분석, VSS(Volume Shadow Copy Service) 스냅샷과 메모리 덤프를 선제 수집 | 증거 수집 소요 시간 |
 | 파일리스 악성코드 (Fileless Malware) | 디스크 기록 없이 WMI(Windows Management Instrumentation)나 레지스트리로 실행되어 디스크 아티팩트 부재 | WMI 리포지토리 분석, ASEP(Auto-Start Extensibility Point) 점검, 메모리의 VAD(Virtual Address Descriptor) 트리 분석 | 자동 실행 항목 변경 건수 |
 
 ## Ⅵ. 디지털 아티팩트에 대한 기술사적 제언

@@ -20,7 +20,7 @@ extra:
 ## Ⅰ. 칩렛과 UCIe의 개요
 
 - 핵심 요약 : 칩렛과 UCIe는 반도체 기능을 다이 간 조합으로 확장하는 모듈형 통합 접근.
-- 개념 : UCIe (Universal Chiplet Interconnect Express)는 패키지 내 die-to-die PHY, 프로토콜 계층, 소프트웨어 모델을 규정하는 표준.
+- 개념 : UCIe (Universal Chiplet Interconnect Express)는 패키지 내 다이 간 연결을 위한 PHY, 프로토콜 계층, 소프트웨어 모델을 규정하는 표준.
 - 배경 및 필요성 : 단일 대형 다이의 수율·비용 한계와 다양한 공정 최적화 요구.
 - 주요 목적 : 모듈형 반도체 통합과 다중 공급자 칩렛 생태계 기반 마련.
 
