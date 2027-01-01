@@ -33,7 +33,7 @@ extra:
 1. 조기 검증 : 코딩과 커밋 단계에서 결함을 찾음 → 운영 단계에서 발견할 때보다 수정 비용과 영향 범위가 작아짐.
 2. 정적 분석 : SAST (Static Application Security Testing)가 소스코드를 분석해 인젝션, 크로스 사이트 스크립팅 같은 결함을 검출 → 실행 전에 코드 수준 결함을 제거.
 3. 공급망 분석 : SCA (Software Composition Analysis)가 오픈소스 종속성의 알려진 취약점과 라이선스를 점검하고 SBOM (Software Bill of Materials, 소프트웨어 구성 명세서)을 생성 → 외부 라이브러리 위험을 가시화.
-4. 동적·운영 검증 : DAST (Dynamic Application Security Testing)와 IAST (Interactive Application Security Testing)로 실행 중 취약점을 확인하고, RASP (Runtime Application Self-Protection)과 CSPM (Cloud Security Posture Management)으로 운영 중 공격과 클라우드 설정 오류를 감시.
+4. 동적·운영 검증 : DAST (Dynamic Application Security Testing)와 IAST (Interactive Application Security Testing)로 실행 중 취약점을 확인하고, RASP (Runtime Application Self-Protection)과 CSPM (Cloud Security Posture Management)으로 운영 중 공격과 클라우드 설정 오류를 감시 → 배포 후에도 결함·노출을 지속 차단.
 5. 인프라 코드 검사 : IaC(Infrastructure as Code) 템플릿의 포트 개방과 과도한 권한 설정을 배포 전에 차단 → 설정 오류로 인한 노출을 줄임.
 
 ## Ⅲ. DevSecOps의 구조 (흐름)

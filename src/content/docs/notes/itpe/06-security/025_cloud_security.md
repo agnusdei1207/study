@@ -30,7 +30,7 @@ extra:
 
 - 핵심 요약 : 책임 경계의 명시, 설정 상태의 상시 점검, 워크로드 런타임 보호가 결합되어 클라우드 설정 오류를 조기에 찾고 관리 범위를 단일화하는 구조.
 
-1. 책임 공유 모델 (Shared Responsibility Model, 인프라는 CSP가, 데이터와 설정은 고객이 맡는 책임 분담 원칙) : 책임 분계점이 서비스 모델별로 정해져 보안 책임 누락을 줄임.
+1. 책임 공유 모델 (Shared Responsibility Model, 인프라는 CSP가, 데이터와 설정은 고객이 맡는 책임 분담 원칙) : 서비스 모델별로 책임 분계점을 정함 → 보안 책임 누락 감소.
 2. CSPM (Cloud Security Posture Management, 클라우드 설정 상태 점검 관리) : 클라우드 API로 자산 설정을 주기적으로 점검 → 공개 설정과 과다 권한의 조기 탐지.
 3. CWPP (Cloud Workload Protection Platform, 클라우드 워크로드 보호 플랫폼) : 컨테이너와 VM(Virtual Machine) 등 실행 중인 워크로드를 보호 → 런타임 위협의 즉시 차단.
 4. CNAPP (Cloud-Native Application Protection Platform, 클라우드 네이티브 애플리케이션 보호 플랫폼) : CSPM과 CWPP 등 기능을 통합 → 멀티 클라우드를 단일 화면에서 관리.

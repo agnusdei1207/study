@@ -34,7 +34,7 @@ extra:
 1. 물리적 덧붙이기 (Overstickering) : 공유 킥보드, 자전거, 식당 주문대 등 공공장소의 정상 QR 위에 악성 스티커를 덧붙임 → 불특정 다수가 무심코 스캔.
 2. 이메일 필터 우회 : 본문에 텍스트 링크가 없고 QR 이미지만 첨부 → 이메일 보안 게이트웨이 (SEG, Secure Email Gateway)의 링크 기반 필터를 통과하고, 사용자가 모바일로 전환하여 PC 보안망 밖에서 열람.
 3. 동적 리다이렉션 : 정상 주소로 먼저 접속시킨 뒤 모바일 환경에서만 피싱 페이지로 이동 → 자동 분석 도구의 탐지를 회피.
-4. 악성 앱 유포 : 금융, 공공 안내 앱으로 위장한 악성 APK (APK, Android Package Kit)를 설치하게 하여 문자(SMS, Short Message Service) 수신 권한과 통화 권한을 장악.
+4. 악성 앱 유포 : 금융·공공 안내 앱으로 위장한 악성 APK (APK, Android Package Kit)를 설치하게 함 → 문자(SMS, Short Message Service) 수신 권한과 통화 권한 장악.
 
 ## Ⅲ. 큐싱(QR Code Phishing)의 구조 (흐름)
 

@@ -31,9 +31,9 @@ extra:
 - 핵심 요약 : 인증서 파일과 저장된 비밀번호가 함께 단말에 남아 있었던 점, 단말 무결성을 확인하지 않은 원격 접속이 피해를 키움.
 
 1. 파일형 인증서 보관 : 공개키 인증서와 개인키 파일이 로컬 디스크 폴더에 평문 파일로 존재 → 복사만으로 탈취 가능.
-2. 단일 비밀번호 의존 : 개인키를 여는 비밀번호가 브라우저나 메모리에 남아 있어 인포스틸러가 함께 수집.
+2. 단일 비밀번호 의존 : 개인키를 여는 비밀번호가 브라우저나 메모리에 남음 → 인포스틸러의 자격증명 수집 대상.
 3. 단말 무결성 검증 미흡 : 원격 접속 시 백신과 EDR(Endpoint Detection and Response) 실행 여부를 확인하지 않고 인증서만으로 통과 → 감염 단말이 행정망에 진입.
-4. 사후 긴급 대응 : 유출 확인 즉시 해당 인증서를 CRL(Certificate Revocation List)과 OCSP(Online Certificate Status Protocol)로 효력 정지하고 접속 차단.
+4. 사후 긴급 대응 : 유출 확인 즉시 CRL(Certificate Revocation List)과 OCSP(Online Certificate Status Protocol)로 인증서 효력 정지·접속 차단 → 추가 피해 확산 억제.
 
 ```text
 [ 침해 흐름 ]

@@ -32,7 +32,7 @@ extra:
 
 1. 계층형 설계 : 대한민국 정부 디자인 시스템 (KRDS, Korea Government Design System)을 토대로 스타일, 컴포넌트, 패턴을 계층으로 정의 → 기관이 같은 부품으로 화면을 조립해 개발 중복 감소.
 2. 5대 설계 원칙 : 사용자 중심, 포용성, 일관성과 조화, 간결한 이용, 이해하기 쉬운 상호작용을 기준으로 삼음 → 화면 검수 기준이 명확해짐.
-3. 접근성 기준 내장 : 웹 접근성 (KWCAG, Korean Web Content Accessibility Guidelines) 준수를 품질 기준으로 두어 장애인과 고령자의 접근 장벽을 설계 단계에서 제거.
+3. 접근성 기준 내장 : 웹 접근성 (KWCAG, Korean Web Content Accessibility Guidelines) 준수를 품질 기준으로 두고 설계·검수를 수행 → 장애인과 고령자의 접근 장벽을 설계 단계에서 제거.
 4. 사용성 검증 : 사용성 테스트 (UT, Usability Test)를 실제 취약계층 대상으로 수행 → 과업 완결 여부를 화면 형식보다 우선하여 확인.
 
 ## Ⅲ. 디지털 정부서비스 UI/UX 가이드라인의 구조 (흐름)

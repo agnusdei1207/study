@@ -16,6 +16,7 @@ extra:
 ---
 
 ## 연관 키워드
+
 - Text2SQL, 스키마 링킹, Few-Shot, 자가 교정, 시맨틱 레이어, 데이터 민주화, LLM, RAG
 
 ## Ⅰ. Text2SQL의 개요

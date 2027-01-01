@@ -16,6 +16,7 @@ extra:
 ---
 
 ## 연관 키워드
+
 - ELK 스택, Elasticsearch, Logstash, Kibana, 로그 수집, 검색, 시각화
 
 ## Ⅰ. ELK 스택의 개요

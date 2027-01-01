@@ -16,6 +16,7 @@ extra:
 ---
 
 ## 연관 키워드
+
 - 동적 SQL, 정적 SQL, 하드 파싱, 소프트 파싱, 바인드 변수, SQL 인젝션, MyBatis, Querydsl
 
 ## Ⅰ. 동적 SQL의 개요

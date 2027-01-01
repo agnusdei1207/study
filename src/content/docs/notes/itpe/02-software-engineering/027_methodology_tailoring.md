@@ -16,6 +16,7 @@ extra:
 ---
 
 ## 연관 키워드
+
 - 방법론 테일러링, 생명주기 모형, ISO/IEC/IEEE 12207, CMMI
 - 테일러링 기록부(Tailoring Record), 위험 기반 선택, 획일 적용
 

@@ -16,6 +16,7 @@ extra:
 ---
 
 ## 연관 키워드
+
 - 실내 매핑 데이터 포맷, OGC, GeoJSON, 실내 공간정보, IPS, 디지털 트윈, 객체 계층, 피처 유형
 
 ## Ⅰ. 실내 매핑 데이터 포맷의 개요
@@ -34,7 +35,7 @@ extra:
 2. OGC(OGC, Open Geospatial Consortium) 표준 : GeoJSON 기반 구조를 공통 규약으로 따름 → 서로 다른 시스템 간 데이터 교환 호환성 확보.
 3. IPS(Indoor Positioning System, 실내 측위 시스템) 연동 : BLE나 Wi-Fi 비콘의 신호로 위치를 추정하고 그 결과를 IMDF 도면 위에 표시 → 실내 위치 서비스의 기준 지도 역할.
 4. 디지털 트윈 (Digital Twin) 연계 : BIM(Building Information Modeling) 모델을 경량화해 IoT(Internet of Things) 센서 값을 겹쳐 보여줌 → 건물 상태를 공간 단위로 모니터링.
-5. 경량 렌더링 : 설계 원본 대신 GeoJSON 기반 경량 데이터를 쓰므로 웹과 모바일에서 빠르게 그릴 수 있음.
+5. 경량 렌더링 : 설계 원본 대신 GeoJSON 기반 경량 데이터를 사용 → 웹과 모바일에서 빠른 렌더링.
 
 ## Ⅲ. 객체 계층의 흐름
 
@@ -45,8 +46,10 @@ extra:
 [ 상태 다이어그램 ]
 
 액터 ─── (주문 생성)
-          ├─ «include» 결제 승인(항상 포함되는 공통 하위 기능)
-          └─ «extend» 쿠폰 적용(조건이 충족될 때 선택적으로 확장)
+  ├─ «include» 결제 승인
+  │   (항상 포함되는 공통 하위 기능)
+  └─ «extend» 쿠폰 적용
+      (조건이 충족될 때 선택적으로 확장)
 ```
 
 ```text

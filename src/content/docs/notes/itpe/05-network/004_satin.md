@@ -53,13 +53,20 @@ extra:
 ```
 
 ```text
-[우주계층] LEO(Low Earth Orbit)·MEO(Medium Earth Orbit)·GEO(Geostationary Earth Orbit) 위성·게이트웨이
-                    ↓ 백홀·커버리지
-[공중계층] HAPS·UAV·이동형 중계
-                    ↓ 접속·보강
-[지상계층] 기지국·광전송망·핵심망
-                    ↓
-[단말] 다중 접속·선택·이동성 전환
+[우주계층]
+LEO (Low Earth Orbit)
+MEO (Medium Earth Orbit)
+GEO (Geostationary Earth Orbit)
+위성·게이트웨이
+       ↓ 백홀·커버리지
+[공중계층]
+HAPS·UAV·이동형 중계
+       ↓ 접속·보강
+[지상계층]
+기지국·광전송망·핵심망
+       ↓
+[단말]
+다중 접속·선택·이동성 전환
 ```
 
 ## Ⅳ. 위성망·공중망·지상망의 비교

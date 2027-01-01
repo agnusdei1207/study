@@ -100,7 +100,7 @@ SSTI : {{7*7}} 입력
 
 - 핵심 요약 : 개발 파이프라인의 자동 검사, 최소 권한 실행 환경, 다층 방어를 결합해 인젝션을 설계 단계부터 차단하는 체계로 정착.
 
-1. 개발 조직은 CI(Continuous Integration)/CD(Continuous Delivery) 파이프라인에 SAST와 DAST(Dynamic Application Security Testing)를 연결해, 인젝션 취약점이 배포 전에 걸러지도록 .
+1. 개발 조직은 CI(Continuous Integration)/CD(Continuous Delivery) 파이프라인에 SAST와 DAST(Dynamic Application Security Testing)를 연결해, 인젝션 취약점이 배포 전에 걸러지도록 자동화 게이트를 둘 필요.
 2. 운영 조직은 웹 프로세스를 일반 권한으로 구동하고 셸 바이너리가 없는 경량 컨테이너 이미지를 사용해, 명령 주입이 성공해도 시스템 영향이 제한되도록 하는 것이 바람직.
 3. 보안 조직은 웹 애플리케이션 방화벽(WAF, Web Application Firewall)과 RASP(Runtime Application Self-Protection)를 함께 두어, 네트워크 경계와 애플리케이션 실행 시점이라는 두 지점에서 인젝션을 막는 다층 방어를 구성.
 

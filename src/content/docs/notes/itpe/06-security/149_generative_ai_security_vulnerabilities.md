@@ -32,8 +32,8 @@ extra:
 - 핵심 요약 : 취약점이 입력, 데이터, 출력, 에이전트 실행의 네 지점에 걸쳐 있어 단계별 통제를 설계해야 하는 특징.
 
 1. 자연어 입력 공격 : 공격자가 지시문을 문장으로 입력하거나 문서에 숨겨 두면 모델이 이를 명령으로 해석 → 입력 필터만으로는 우회가 쉬움.
-2. 데이터 의존성 : 학습 데이터와 RAG (Retrieval-Augmented Generation)가 검색한 문서가 모델의 행동을 바꾸므로 학습 데이터 오염 (Training Data Poisoning)이 장기 백도어로 이어질 수 있음.
-3. 출력의 실행성 : 모델 응답이 브라우저나 데이터베이스 명령으로 전달되면 불안전한 출력 처리 (Insecure Output Handling)가 곧 원격 코드 실행으로 이어짐.
+2. 데이터 의존성 : 학습 데이터와 RAG (Retrieval-Augmented Generation) 검색 문서가 모델 행동을 바꿈 → 학습 데이터 오염 (Training Data Poisoning)이 장기 백도어로 이어질 수 있음.
+3. 출력의 실행성 : 모델 응답이 브라우저나 데이터베이스 명령으로 전달 → 불안전한 출력 처리 (Insecure Output Handling)가 원격 코드 실행으로 이어짐.
 4. 에이전트 권한 : 모델이 API (Application Programming Interface)를 직접 호출하면 과도한 자율성 (Excessive Agency)으로 파괴적 작업이 일어날 수 있음 → 권한 최소화가 필요.
 
 ## Ⅲ. 생성형 AI 보안취약점의 구조 (흐름)

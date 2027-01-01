@@ -33,7 +33,7 @@ extra:
 1. 하이브리드 암호화 (Hybrid Encryption) : 파일마다 AES(Advanced Encryption Standard) 대칭키로 고속 암호화하고, 그 대칭키를 공격자의 공개키(RSA, Rivest-Shamir-Adleman)로 감싸 파일 헤더에 넣음 → 공격자만 복호 키를 보유.
 2. 간헐적 암호화 (Intermittent Encryption, 파일의 일부 구간만 건너뛰며 암호화) → 암호화 속도를 높이고 백신의 입출력 탐지를 우회.
 3. 백업 선행 파괴 : 볼륨 섀도 복사본을 삭제(vssadmin delete shadows)하고 백업 에이전트를 강제 종료 → 복구 수단을 먼저 제거.
-4. 도메인 장악 : 자격증명 탈취 도구와 Pass-the-Hash (비밀번호 대신 해시 값으로 인증하는 횡적 이동 기법)로 AD(Active Directory) 관리 권한을 얻은 뒤, 그룹 정책으로 전사에 감염 명령을 배포.
+4. 도메인 장악 : 자격증명 탈취 도구와 Pass-the-Hash (비밀번호 대신 해시 값으로 인증하는 횡적 이동 기법)로 AD(Active Directory) 관리 권한을 획득하고 그룹 정책으로 전사에 감염 명령 배포 → 단일 침해가 조직 전체로 확산.
 
 ## Ⅲ. 랜섬웨어(Ransomware)의 구조 (흐름)
 

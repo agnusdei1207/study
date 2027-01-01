@@ -35,7 +35,7 @@ extra:
 1. ML-KEM (Module-Lattice-Based Key-Encapsulation Mechanism, FIPS 203) : 모듈 격자 난제 기반의 키 캡슐화 방식 → 고속 연산과 상대적으로 작은 키 크기 제공.
 2. ML-DSA (Module-Lattice-Based Digital Signature Algorithm, FIPS 204) : 격자 기반 전자서명 → 검증 속도가 빨라 범용 서명 표준으로 쓰기 적합.
 3. SLH-DSA (Stateless Hash-Based Digital Signature Algorithm, FIPS 205) : 해시 함수의 안전성만 가정하는 서명 방식 → 격자 수학이 깨질 경우의 백업 선택지.
-4. FN-DSA(FALCON) : 격자 기반으로 서명 크기를 줄이는 방식으로, 표준화가 진행 중이며 서명 크기 제약이 큰 환경의 후보.
+4. FN-DSA(FALCON) : 격자 기반으로 서명 크기를 줄이는 방식 → 서명 크기 제약이 큰 환경에 적합한 후보로 표준화 진행 중.
 
 ## Ⅲ. 양자내성암호(Post-Quantum Cryptography)의 구조 (흐름)
 

@@ -15,6 +15,7 @@ extra:
 ---
 
 ## 연관 키워드
+
 - 격리수준, Dirty Read, Non-repeatable Read, Phantom, MVCC, 직렬화 가능성
 
 ## Ⅰ. 트랜잭션 격리 수준의 개요

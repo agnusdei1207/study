@@ -63,7 +63,7 @@ extra:
 
 ## Ⅳ. GDPR과 EU Data Act의 비교
 
-- 핵심 요약 : GDPR이 개인 정보 자체를 보호하는 법이라면, EU Data Act는 기기가 만든 산업 데이터의 활용권을 보장하는 법이다.
+- 핵심 요약 : GDPR이 개인정보 자체를 보호하는 법이라면, EU Data Act는 기기가 만든 산업 데이터의 활용권을 보장하는 법이다.
 
 | 비교 항목 | GDPR (General Data Protection Regulation) | EU Data Act |
 | --- | --- | --- |

@@ -34,7 +34,7 @@ extra:
 2. 얕은 인가 검증 : 토큰 서명만 확인하고 접속 IP·디바이스 등 요청 문맥을 검증하지 않음 → 장기간 대량 조회가 정상 트래픽처럼 보임.
 3. 대량 조회 통제 부재 : API 호출 빈도 제한 (Rate Limiting) 임계치 미설정 → 단시간 대량 반출을 차단하지 못함.
 4. 탐지 공백 : 이상 행위 탐지 (UEBA, User and Entity Behavior Analytics) 부재 → 유출 인지가 지연됨.
-5. 보호대책의 장점 : 키를 키 관리 서비스 (KMS, Key Management Service)와 HSM (Hardware Security Module)에 격리하고, 토큰을 DPoP (Demonstrating Proof-of-Possession)로 요청자 키에 묶으면, 노출된 키 하나로 전체 세션이 열리는 구조를 끊을 수 있음.
+5. 보호대책의 장점 : 키를 키 관리 서비스 (KMS, Key Management Service)와 HSM (Hardware Security Module)에 격리하고 토큰을 DPoP (Demonstrating Proof-of-Possession)로 요청자 키에 묶음 → 노출된 키 하나로 전체 세션이 열리는 구조 차단.
 
 ## Ⅲ. 쿠팡 사고 보호대책의 구조 (흐름)
 

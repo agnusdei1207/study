@@ -28,11 +28,11 @@ extra:
 
 ## Ⅱ. 데이터 변조(Modification)와 위조(Fabrication)의 특징 및 장점
 
-- 핵심 요약 : 두 공격은 대상 속성이 다르므로 방어 수단도 달라지며, 암호학적 키가 결합된 인증이 두 공격을 모두 막는 기반이 .
+- 핵심 요약 : 두 공격은 대상 속성이 다르므로 방어 수단도 달라지며, 암호학적 키가 결합된 인증이 두 공격을 모두 막는 기반이다.
 
 1. 변조의 특징 : 전송 패킷의 필드 값을 바꾸거나 데이터베이스 질의어 SQL(Structured Query Language)에 악성 구문을 넣는 SQL 삽입 (SQL Injection)으로 수정 → 무결성이 깨져 잘못된 결제나 데이터 훼손이 발생.
 2. 위조의 특징 : 발신 IP나 MAC(Media Access Control) 주소를 도용해 ARP 응답(Reply)을 뿌리거나 허위 DNS 응답을 먼저 보냄 → 가짜 서버로 유도되어 진본성이 깨짐.
-3. 키 기반 인증 : 단순 체크섬(CRC, Cyclic Redundancy Check)은 재계산이 가능해 방어가 어렵고, HMAC (Hash-based Message Authentication Code, 비밀키 기반 메시지 인증 코드)과 디지털 서명 (Digital Signature)을 쓰면 위변조가 드러남.
+3. 키 기반 인증 : 단순 체크섬(CRC, Cyclic Redundancy Check)은 누구나 재계산할 수 있어 위변조 방어가 어려움 → HMAC (Hash-based Message Authentication Code, 비밀키 기반 메시지 인증 코드)과 디지털 서명 (Digital Signature)으로 위변조 탐지.
 
 ## Ⅲ. 데이터 변조(Modification)와 위조(Fabrication)의 구조 (흐름)
 
@@ -71,7 +71,7 @@ extra:
 
 ## Ⅴ. 데이터 변조와 위조의 한계와 방안
 
-- 핵심 요약 : 해시 재계산, 재전송, 개인키 노출이라는 세 가지 빈틈을 키 기반 무결성, 일회성 값, 하드웨어 키 보관으로 막아야 .
+- 핵심 요약 : 해시 재계산, 재전송, 개인키 노출이라는 세 가지 빈틈을 키 기반 무결성, 일회성 값, 하드웨어 키 보관으로 막아야 한다.
 
 | 한계 | 원인·영향 | 대응 방안 | 관리 지표 |
 | --- | --- | --- | --- |

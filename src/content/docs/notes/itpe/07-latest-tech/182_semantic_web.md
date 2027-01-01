@@ -36,6 +36,10 @@ extra:
 4. 표준 질의 : SPARQL 질의 언어 (SPARQL Protocol and RDF Query Language)로 그래프 패턴을 질의 → 시스템이 달라도 같은 질의 방식을 사용.
 5. 기계 가독 직렬화 : JSON-LD (JavaScript Object Notation for Linked Data, JSON 형식의 의미 표현)로 웹 문서에 의미 정보를 포함 → 검색엔진과 에이전트가 내용을 해석.
 
+## Ⅲ. 시맨틱 웹의 구조 및 구성 요소
+
+- 핵심 요약 : 식별자와 직렬화 위에 RDF 데이터 모델, 온톨로지 어휘, 규칙 추론, 신뢰 계층이 순서대로 쌓이는 층위 구조.
+
 ```text
 [ 시맨틱 웹 계층 구조 ]
 
@@ -64,9 +68,6 @@ extra:
 서울
 ```
 
-## Ⅲ. 시맨틱 웹의 구조 및 구성 요소
-
-- 핵심 요약 : 식별자와 직렬화 위에 RDF 데이터 모델, 온톨로지 어휘, 규칙 추론, 신뢰 계층이 순서대로 쌓이는 층위 구조.
 - 자원 기술 틀 (RDF, Resource Description Framework) : 주어-술어-목적어 트리플 (Triple)로 자원을 기술하는 W3C 표준 데이터 모델.
 - RDF 스키마 (RDFS, RDF Schema) : 클래스 계층과 속성의 정의역, 치역을 선언하는 기초 어휘 체계.
 - 웹 온톨로지 언어 (OWL, Web Ontology Language) : 클래스 간 관계와 공리를 기술하는 언어로, 프로파일에 따라 추론 복잡도가 달라짐.

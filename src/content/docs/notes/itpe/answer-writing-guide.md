@@ -1,8 +1,12 @@
 ---
 title: "ITPE 답안 작성법 (Answer Writing Guide)"
 description: "정보관리기술사 답안의 표준 뼈대 구조(7프레임)와 작성 규칙"
+author: "agnusdei1207"
+date: "2027-01-01T00:00:00+09:00"
 tags:
   - "notes-itpe"
+extra:
+  model: "solar mini 4 free"
 ---
 
 ## 목적

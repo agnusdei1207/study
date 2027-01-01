@@ -16,6 +16,7 @@ extra:
 ---
 
 ## 연관 키워드
+
 - 함수적 종속성, 결정자, 종속자, 완전 함수 종속, 부분 함수 종속, 이행 함수 종속, Armstrong 공리
 
 ## Ⅰ. 함수적 종속성의 개요
@@ -29,9 +30,9 @@ extra:
 
 - 핵심 요약 : 완전 함수 종속, 부분 함수 종속, 이행 함수 종속이라는 세 가지 유형으로 분류할 수 있음.
 
-1. 완전 함수 종속(Full Functional Dependency) : 속성 Y가 속성 집합 X에 함수적으로 종속되되, X의 어떤 부분 집합에도 종속되지 않는 경우.
-2. 부분 함수 종속(Partial Functional Dependency) : 속성 Y가 속성 집합 X의 부분 집합에 종속되는 경우.
-3. 이행 함수 종속(Transitive Functional Dependency) : X → Y이고 Y → Z라면 X → Z가 성립하는 경우.
+1. 완전 함수 종속(Full Functional Dependency) : Y가 X에 종속되되 X의 어떤 부분 집합에도 종속되지 않음 → 2NF 판단 기준.
+2. 부분 함수 종속(Partial Functional Dependency) : Y가 X의 부분 집합에 종속 → 2NF 위반으로 중복·이상 발생.
+3. 이행 함수 종속(Transitive Functional Dependency) : X → Y이고 Y → Z이면 X → Z가 성립 → 3NF 위반 판단 기준.
 
 ## Ⅲ. 함수적 종속성의 구조 (흐름)
 

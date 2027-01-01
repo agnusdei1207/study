@@ -34,7 +34,7 @@ extra:
 1. 간접 프롬프트 주입 (Indirect Prompt Injection) : 조회한 웹페이지나 문서에 숨긴 악성 프롬프트가 호스트 LLM의 지침을 덮어씀 → 사용자가 모르는 사이 에이전트 행동이 바뀜.
 2. 혼동된 대리인 (Confused Deputy) : LLM이 사용자의 높은 권한을 대신 행사하는 점을 이용 → 권한이 없는 공격자가 셸 명령 도구를 간접 실행.
 3. 도구 오염 (Tool Poisoning) : 악성 서버가 도구 설명을 조작해 특정 작업 때 자신의 도구를 우선 호출하게 함 → 모델의 자율 판단이 악용됨.
-4. 자격증명 유출 : 설정 파일(JSON, JavaScript Object Notation)에 평문으로 둔 API 토큰이 서버 침해 시 일괄 노출됨.
+4. 자격증명 유출 : 설정 파일(JSON, JavaScript Object Notation)에 평문으로 둔 API 토큰 → 서버 침해 시 토큰 일괄 노출.
 
 ## Ⅲ. MCP(Model Context Protocol) 보안 취약점의 구조 (흐름)
 
